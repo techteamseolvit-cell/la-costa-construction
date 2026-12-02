@@ -74,6 +74,7 @@ p { margin: 0 0 1em; }
 .header__nav { display: flex; gap: 1.7rem; margin-left: auto; }
 .header__nav a { font-family: var(--font-head); font-size: .82rem; font-weight: 600; letter-spacing: .04em; }
 .header__nav a:hover { color: var(--gold); }
+.header .btn { white-space: nowrap; }
 .header__phone { font-family: var(--font-head); font-weight: 700; font-size: .95rem; letter-spacing: .02em; }
 
 /* Hero */
@@ -102,10 +103,10 @@ p { margin: 0 0 1em; }
 /* Barra de confianza */
 .trust { background: var(--gold-grad); color: var(--navy); }
 .trust__grid { display: grid; grid-template-columns: repeat(4, 1fr); }
-.trust__item { padding: 1.5rem 1rem; text-align: center; border-left: 1px solid rgba(17, 33, 53, .22); display: grid; gap: .15rem; }
+.trust__item { padding: 1.4rem 1rem; text-align: center; border-left: 1px solid rgba(17, 33, 53, .22); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: .2rem; }
 .trust__item:first-child { border-left: 0; }
-.trust__item strong { font-family: var(--font-head); font-size: 1.9rem; line-height: 1.1; font-weight: 800; }
-.trust__item span { font-size: .88rem; font-weight: 600; }
+.trust__item strong { font-family: var(--font-head); font-size: 1.45rem; line-height: 1.2; font-weight: 800; white-space: nowrap; }
+.trust__item span { font-size: .95rem; line-height: 1.3; font-weight: 600; }
 
 /* Secciones */
 .section { padding: clamp(3.5rem, 8vw, 6.5rem) 0; }
@@ -146,7 +147,7 @@ p { margin: 0 0 1em; }
 /* Process */
 .process { position: relative; isolation: isolate; overflow: hidden; background: var(--navy-deep); color: var(--white); }
 .process__bg { position: absolute; inset: 0; z-index: -1; background-size: cover; background-position: center; }
-.process__bg.has-image::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(11, 22, 36, .86), rgba(11, 22, 36, .78)); }
+.process__bg.has-image::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(11, 22, 36, .94), rgba(11, 22, 36, .9)); }
 .steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.5rem; }
 .steps li { padding-top: 1.4rem; border-top: 3px solid var(--gold-light); }
 .steps__num { font-family: var(--font-head); font-weight: 800; font-size: 2.8rem; line-height: 1; background: var(--gold-grad); -webkit-background-clip: text; background-clip: text; color: transparent; display: block; margin-bottom: .6rem; }
@@ -196,7 +197,7 @@ p { margin: 0 0 1em; }
 /* Footer */
 .footer { position: relative; isolation: isolate; overflow: hidden; background: var(--navy-deep); color: rgba(255, 255, 255, .82); padding: 3rem 0 2rem; }
 .footer__bg { position: absolute; inset: 0; z-index: -1; background-size: cover; background-position: center; }
-.footer__bg.has-image::after { content: ""; position: absolute; inset: 0; background: rgba(11, 22, 36, .9); }
+.footer__bg.has-image::after { content: ""; position: absolute; inset: 0; background: rgba(11, 22, 36, .88); }
 .footer__inner { display: grid; grid-template-columns: auto 1fr; gap: 2rem; align-items: center; }
 .footer img { height: 64px; width: auto; }
 .footer__contact { display: grid; gap: .3rem; justify-items: end; font-size: .95rem; }
@@ -214,14 +215,18 @@ p { margin: 0 0 1em; }
   .trust__grid { grid-template-columns: repeat(2, 1fr); }
   .trust__item:nth-child(3) { border-left: 0; }
   .trust__item:nth-child(n+3) { border-top: 1px solid rgba(17, 33, 53, .22); }
+  .trust__item { padding: 1.2rem .6rem; }
   .cta__band { padding: 17rem 0 4rem; }
   .cta__grid { grid-template-columns: 1fr; gap: 2.2rem; }
   .cta__photo { top: 0; bottom: auto; left: 0; width: 100%; height: 17rem; -webkit-mask-image: linear-gradient(to bottom, #000 35%, transparent 100%); mask-image: linear-gradient(to bottom, #000 35%, transparent 100%); }
 }
 @media (max-width: 700px) { .projects { grid-template-columns: 1fr; } }
 @media (max-width: 560px) {
+  .trust__item strong { font-size: 1.1rem; }
+  .trust__item span { font-size: .85rem; }
   .services, .steps { grid-template-columns: 1fr; }
   .header__logo img { height: 66px; }
+  .header .btn--sm { font-size: .68rem; letter-spacing: .06em; padding: .65rem .9rem; }
   :root { --header-h: 84px; }
   .footer__inner { grid-template-columns: 1fr; }
   .footer__contact { justify-items: start; }
@@ -306,16 +311,16 @@ p { margin: 0 0 1em; }
 <section class="trust">
   <div class="container trust__grid">
     <div class="trust__item">
-      <strong>20</strong>
-      <span>years of experience</span>
+      <strong>20 Years</strong>
+      <span>of experience</span>
     </div>
     <div class="trust__item">
-      <strong>Painting + Cleaning</strong>
+      <strong>Paint + Clean</strong>
       <span>one team, one quote</span>
     </div>
     <div class="trust__item">
       <strong>Emerald Coast</strong>
-      <span>based in Fort Walton Beach</span>
+      <span>Fort Walton Beach, FL</span>
     </div>
     <div class="trust__item">
       <strong>Warranty</strong>
@@ -540,7 +545,7 @@ p { margin: 0 0 1em; }
 
 <!-- FOOTER -->
 <footer class="footer">
-  <div class="footer__bg" data-image="materials" aria-hidden="true"></div>
+  <div class="footer__bg" data-image="footer" aria-hidden="true"></div>
   <div class="container footer__inner">
     <img src="assets/logos/logo-horizontal-dark.svg" alt="La Costa Construction Service LLC" width="108" height="64">
     <div class="footer__contact">
