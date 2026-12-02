@@ -1,60 +1,59 @@
 # Prompts de imágenes — La Costa Construction Service LLC
 
-12 prompts para generar fotos de proyecto con apariencia real (estilo fotografía documental de contratista, Emerald Coast / Fort Walton Beach, FL).
+12 prompts para fotos de proyecto con apariencia real: **casas de clase media** de Fort Walton Beach / Emerald Coast, FL (ranch de un piso, siding o stucco normal, muebles y cocinas comunes). Nada de mansiones ni lujo.
 
 ## Cómo usarlos
 
 1. Genera cada imagen con el nombre de archivo indicado.
 2. Convierte a **WebP** (calidad ~80) y guárdala en `assets/img/` con ese nombre exacto (ej. `project-01.webp`).
-3. La landing las detecta sola: si la foto no existe se ve un fondo navy con la marca; si existe, se reemplaza.
+3. La landing las detecta sola.
 
-Formato sugerido: **16:9 / 3:2 horizontal**, mínimo 1600 px de ancho. `hero` y `project-01` van a pantalla completa en el hero, así que deben ser horizontales.
+Formato: horizontal 16:9 / 3:2, mínimo 1600 px de ancho.
 
 ## Bloque de estilo (se pega al final de cada prompt)
 
-> Photorealistic documentary photograph, shot on a full-frame DSLR, 35mm lens, natural light, true-to-life colors, subtle film grain, sharp focus on the subject, realistic textures and slight imperfections, professional contractor portfolio photo. No text, no logos, no watermarks, no captions, no people looking at the camera, no illustration, no CGI look, no HDR oversaturation.
+> Photorealistic documentary photograph, taken like a real contractor's phone/DSLR job photo, natural light, true-to-life colors, realistic textures and small imperfections, ordinary middle-class American home, modest and lived-in, not staged, not luxury, not a magazine shoot. No text, no logos, no watermarks, no people looking at the camera, no illustration, no CGI look, no HDR oversaturation.
 
 ## Prompts
 
-### 1 · `hero.webp` — Hero (exterior, 16:9)
-Wide exterior shot of a single-story Florida Gulf Coast home with freshly painted soft warm-white stucco walls, crisp white trim and a deep navy front door, tidy landscaping with sea oats and a small palm, concrete driveway, clear blue sky with a few soft clouds, late-afternoon golden light. The paint finish is flawless and even. Eye-level, slightly low angle, wide composition with space on the left side of the frame.
+### 1 · `hero.webp` — 16:9
+Exterior of an ordinary single-story ranch-style home in a Florida Gulf Coast suburb, freshly painted light gray-beige with white trim and a dark gray front door, attached one-car garage, a simple concrete driveway, a small lawn with a couple of shrubs and one palm tree, neighbors' similar houses softly visible down the street, clear sky, soft late-afternoon light. Paint looks clean and even. Eye-level, wide, space on the left side of the frame.
 
-### 2 · `problem.webp` — Sección "El problema" (4:3)
-Close-up of the exterior wall of a coastal Florida home with weathered, sun-faded paint: peeling and bubbling patches, hairline cracks and chalky residue on lap siding, harsh midday sun, a small section already scraped and primed in clean contrast. Honest, documentary look of surface wear before a repaint. Shallow depth of field.
+### 2 · `problem.webp` — 4:3
+Close-up of the exterior wall of a modest Florida home with sun-faded, peeling paint on wood trim and siding near a window, chalky residue, small cracks, one small patch already scraped to show the bare surface. Plain, honest documentary shot of normal wear from sun and humidity. Shallow depth of field.
 
-### 3 · `project-01.webp` — Exterior repaint (3:2, también va al CTA)
-Front elevation of a two-story coastal-style Florida home after a complete exterior repaint: light gray-blue siding, bright white trim and fascia, white columns, dark navy shutters and a natural wood front door. Clean sharp paint lines, manicured lawn, palm trees, golden-hour light, a few long soft shadows. Straight-on, architectural proportions, a clear sense of a finished job.
+### 3 · `project-01.webp` — 3:2 (también va al CTA)
+Front of a typical single-story three-bedroom house with a small front porch after an exterior repaint: soft gray-blue walls, white trim and fascia, a plain white garage door, a simple front door in a muted color, standard shrubs and a modest lawn, a mailbox, a pickup truck parked on the driveway. Ordinary suburban street, clear but not dramatic light. Straight-on, clean paint lines, a normal, believable home.
 
-### 4 · `project-02.webp` — Living room (3:2)
-Bright open-plan living room just after painting: smooth warm-white walls with perfectly straight cut lines against crisp white baseboards and crown molding, large windows with soft sunlight spilling across a light wood floor, a neutral linen sofa and a simple rug, a hint of blue Gulf light outside. Calm, airy, premium feel. Eye-level, slightly wide lens, vertical lines straight.
+### 4 · `project-02.webp` — 3:2
+Small, ordinary living room of a middle-class home just after painting: warm off-white walls with straight cut lines against white baseboards, a standard window with plain blinds, carpet or vinyl plank floor, a regular fabric sofa, a TV stand, a few family items. Natural daylight, normal ceiling height, lived-in and tidy, nothing designer. Eye-level, standard wide lens.
 
-### 5 · `project-03.webp` — Kitchen (3:2)
-Residential kitchen with freshly painted pale sage-gray walls, bright white trim and crown molding, white shaker cabinets and quartz countertops, pendant lights, a window above the sink with daylight. Spotless, finished surfaces, flawless wall-to-ceiling transition. Slightly elevated three-quarter view, soft natural light, no clutter.
+### 5 · `project-03.webp` — 3:2
+Everyday family kitchen with freshly painted light-beige walls, white trim, standard wood-tone or white builder-grade cabinets, laminate or basic granite counters, a regular stainless fridge and a window over the sink. Clean and well finished, a few normal items on the counter. Soft daylight, slightly elevated three-quarter view, no luxury details.
 
-### 6 · `project-04.webp` — Bedroom accent wall (3:2)
-Master bedroom with a deep navy accent wall behind the bed (color close to #112135), the other walls in warm off-white, white trim, a neatly made bed with crisp white and sand-colored linens, wood nightstands with warm lamps, morning light from a side window. The edge between navy and white wall is razor sharp. Eye-level, symmetrical composition, premium and calm.
+### 6 · `project-04.webp` — 3:2
+Regular bedroom with one slate-blue accent wall behind a standard bed, other walls in light warm gray, white trim, simple bedding, basic wooden nightstands and lamps, carpeted floor, daylight from a side window. The line between accent wall and white ceiling is sharp. Modest and comfortable, symmetrical eye-level shot.
 
-### 7 · `project-05.webp` — Front entry detail (3:2)
-Detail of a home's front entry: a solid navy-painted front door with a brushed brass handle, crisp white door frame and trim, painted porch ceiling in soft haint-blue, potted greenery beside the door, warm afternoon light raking across the surface to show a smooth brushed finish. Tight, intimate framing, shallow depth of field.
+### 7 · `project-05.webp` — 3:2
+Detail of the front entry of a modest home: a painted front door in deep blue-gray with a standard brushed-nickel handle, white door frame and trim, a doormat, a small potted plant, plain concrete step, warm afternoon light showing a smooth brushed finish. Tight framing, shallow depth of field, ordinary hardware.
 
-### 8 · `project-06.webp` — Crew detail work (3:2, también usada en "About")
-Over-the-shoulder shot of a professional painter in clean white work clothes carefully cutting in a ceiling line with an angled brush on a freshly primed wall, hand steady, drop cloth on the floor, painter's tape on the edge, a ladder at the side, soft window light. Face turned away or out of frame. Shows precision, craftsmanship and tidy work, not posed.
+### 8 · `project-06.webp` — 3:2 (también en "About")
+Over-the-shoulder shot of a painter in a plain white t-shirt and work pants carefully cutting in along a ceiling line with an angled brush in a normal home bedroom, drop cloth on the carpet, painter's tape on the trim, a stepladder and a paint can with an open lid at the side. Face turned away or out of frame. Authentic work-in-progress, not posed.
 
-### 9 · `project-07.webp` — Bathroom (3:2)
-Modern bathroom just repainted: soft warm-white walls, white semi-gloss trim and door casing with clean lines, a white vanity with a framed mirror, brushed nickel fixtures, a small window with diffused daylight. Impeccably clean and finished, subtle reflection on the semi-gloss trim. Straight-on view, balanced composition.
+### 9 · `project-07.webp` — 3:2
+Standard hall bathroom just repainted: light warm-white walls, white semi-gloss trim and door casing, a basic white tub/shower and a builder-grade vanity with a plain mirror, a small window with daylight. Clean and well finished, nothing luxurious. Straight-on view.
 
-### 10 · `project-08.webp` — Post-construction cleaning (3:2, también en "About")
-Empty living area immediately after a paint and cleaning job: spotless polished floors reflecting window light, freshly painted walls, clean glass doors with a view of palms outside, a neatly folded stack of drop cloths and a bucket tucked in one corner. Bright, airy, ready to move in. Wide shot, strong natural light, calm mood.
+### 10 · `project-08.webp` — 3:2 (también en "About")
+Empty living room and hallway of a regular home right after a paint and cleaning job: freshly painted walls, spotless vinyl-plank floors with light reflections, clean windows, a folded drop cloth and a bucket in one corner. Bright and ready to move in. Wide shot, natural window light.
 
-### 11 · `project-09.webp` — Siding repaint (3:2, también en hero)
-Side exterior of a Florida beach-town house with lap siding repainted in a soft sand-beige, white trim, a small covered porch with wood railings, evening sunlight with a warm glow, a ladder and drop cloth neatly set aside to suggest the job is just done. Sharp paint lines, healthy landscaping, a subtle hint of coastal sky.
+### 11 · `project-09.webp` — 3:2 (también en el hero)
+Side view of a modest one-story house with lap siding repainted in a soft sand-beige, white trim, a small covered back porch with simple wood railings, a wooden privacy fence in the background, a stepladder and drop cloth set to the side. Normal backyard with grass, warm evening light, sharp paint lines.
 
-### 12 · `materials.webp` — Fondo de proceso y footer (16:9)
-Top-down flat lay on a canvas drop cloth: unlabeled paint cans in neutral colors, a set of professional brushes and rollers, painter's tape, a putty knife, color swatch fans in whites, soft grays and navy tones, a pencil and a tape measure. Organized, tidy, premium materials feel. Soft diffused light, muted tones so text can sit on top with a dark overlay.
+### 12 · `materials.webp` — 16:9 (fondo de proceso y footer)
+Top-down flat lay on a canvas drop cloth: plain paint cans, a few brushes and rollers, painter's tape, a putty knife, color swatch cards in whites, grays and one navy tone, a pencil and a tape measure. Tidy, practical tools of the trade, softly worn. Soft diffused light and muted tones so text can sit on top with a dark overlay.
 
 ## Notas
 
-- La landing ya aplica una capa oscura sobre `materials`, así que no necesita ser brillante.
-- Evitar rostros reconocibles, marcas de pintura visibles y texto en las imágenes.
-- Los colores de paleta de marca (navy `#112135`, dorado `#FFD87B` / `#BE811C`) aparecen solo como acentos sutiles (puerta, pared de acento), para no verse forzados.
-- Cuando Miguel envíe sus fotos reales, basta con reemplazar cada `.webp` con el mismo nombre.
+- La landing aplica una capa oscura sobre `materials`; no necesita ser muy luminosa.
+- Evitar rostros reconocibles, marcas de pintura visibles y texto.
+- Cuando Miguel envíe sus fotos reales, reemplaza cada `.webp` con el mismo nombre.
