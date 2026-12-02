@@ -52,7 +52,7 @@ Todos los prompts empiezan con el comando `/proshot`.
 /proshot Side view of a modest one-story house with lap siding repainted in a soft sand-beige, white trim, a small covered back porch with simple wood railings, a wooden privacy fence in the background, a stepladder and drop cloth set to the side. Normal backyard with grass, warm evening light, sharp paint lines.
 
 ### 12 · `materials.webp` — 16:9 (fondo de proceso y footer)
-/proshot Top-down flat lay on a canvas drop cloth: plain paint cans, a few brushes and rollers, painter's tape, a putty knife, color swatch cards in whites, grays and one navy tone, a pencil and a tape measure. Tidy, practical tools of the trade, softly worn. Soft diffused light and muted tones so text can sit on top with a dark overlay.
+/proshot Top-down flat lay on a smooth deep navy blue surface (color close to #112135), neatly arranged in an organized grid with even spacing: brand-new paint cans in white and light gray with clean lids, new unused brushes and rollers with clean bristles, fresh rolls of blue painter's tape, a new putty knife, a clean color swatch fan in whites, soft grays and one gold tone, a pencil and a tape measure. One paint can has a small navy and gold label with the La Costa Construction logo. Everything looks new, clean and professionally organized, with a few small drops of fresh paint as the only touch of work. Soft diffused studio-like daylight, subtle shadows, empty navy space on the left so text can sit on top. 16:9 horizontal. Photorealistic photograph, true-to-life colors, realistic textures. No other text, no watermarks, no people, no illustration, no CGI look, no HDR oversaturation.
 
 ## Notas
 
