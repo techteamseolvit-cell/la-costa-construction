@@ -32,7 +32,7 @@
   --radius: 6px;
   --font-head: "Montserrat", "Arial", sans-serif;
   --font-body: "Open Sans", system-ui, sans-serif;
-  --header-h: 80px;
+  --header-h: 116px;
   --pentagon: polygon(50% 0, 100% 38%, 82% 100%, 18% 100%, 0 38%);
 }
 
@@ -70,7 +70,7 @@ p { margin: 0 0 1em; }
 /* Header */
 .header { position: sticky; top: 0; z-index: 50; background: var(--white); border-bottom: 3px solid transparent; border-image: var(--gold-grad) 1; box-shadow: 0 2px 14px rgba(17, 33, 53, .1); }
 .header__inner { display: flex; align-items: center; gap: 1.5rem; min-height: var(--header-h); }
-.header__logo img { height: 60px; width: auto; }
+.header__logo img { height: 96px; width: auto; }
 .header__nav { display: flex; gap: 1.7rem; margin-left: auto; }
 .header__nav a { font-family: var(--font-head); font-size: .82rem; font-weight: 600; letter-spacing: .04em; }
 .header__nav a:hover { color: var(--gold); }
@@ -171,26 +171,26 @@ p { margin: 0 0 1em; }
 .cta { background: var(--gold-grad); color: var(--navy); }
 .cta__band { position: relative; isolation: isolate; overflow: hidden; padding: clamp(3.5rem, 6vw, 5rem) 0; }
 .cta__photo { position: absolute; top: 0; right: 0; bottom: 0; width: 62%; z-index: -1; background-size: cover; background-position: center; -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 60%); mask-image: linear-gradient(to right, transparent 0%, #000 60%); }
-.cta__grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 520px); gap: clamp(2rem, 5vw, 4.5rem); align-items: start; }
-.cta__copy { display: grid; gap: 1.4rem; justify-items: start; max-width: 32rem; padding-top: 1rem; }
+.cta__grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 520px); gap: clamp(2rem, 5vw, 4.5rem); align-items: center; }
+.cta__copy { display: grid; gap: 1.4rem; justify-items: start; max-width: 32rem; }
 .cta__copy h2, .cta__copy p { margin: 0; }
 .cta__copy p { font-size: 1.05rem; }
 .cta__points { display: grid; gap: .6rem; font-weight: 600; }
 .cta__points li::before { background: var(--navy); }
 
 /* Formulario */
-.form-card { position: relative; background: var(--navy); color: var(--white); border-radius: 10px; border-top: 5px solid var(--gold-light); box-shadow: 0 30px 60px -22px rgba(11, 22, 36, .65); overflow: hidden; min-height: 420px; }
-.form-card__inner { padding: clamp(1.5rem, 3vw, 2.2rem); }
-.form-card h3 { font-size: 1.5rem; margin-bottom: .3rem; }
-.form-card p.sub { color: rgba(255, 255, 255, .72); font-size: .92rem; }
+.form-card { position: relative; background: var(--navy); color: var(--white); border-radius: 10px; border-top: 5px solid var(--gold-light); box-shadow: 0 30px 60px -22px rgba(11, 22, 36, .65); overflow: hidden; }
+.form-card__inner { padding: clamp(1.25rem, 3vw, 1.75rem); }
 .form { display: grid; gap: .9rem; }
-.form label { display: grid; gap: .3rem; font-size: .82rem; font-weight: 600; }
-.form input, .form select, .form textarea { font: inherit; font-weight: 400; padding: .75rem .85rem; border: 1px solid rgba(255, 255, 255, .25); border-radius: var(--radius); background: rgba(255, 255, 255, .07); color: var(--white); width: 100%; }
-.form select option { color: var(--navy); }
-.form input::placeholder, .form textarea::placeholder { color: rgba(255, 255, 255, .45); }
-.form textarea { resize: vertical; min-height: 90px; }
-.form__row { display: grid; grid-template-columns: 1fr 1fr; gap: .9rem; }
-.form__note { margin: 0; font-size: .82rem; min-height: 1.2em; text-align: center; color: rgba(255, 255, 255, .7); }
+.form input[type="text"], .form input[type="tel"], .form input[type="email"], .form textarea { font: inherit; font-size: 1rem; padding: .8rem .9rem; border: 1px solid transparent; border-radius: 5px; background: var(--white); color: var(--navy); width: 100%; }
+.form input::placeholder, .form textarea::placeholder { color: #6b7280; }
+.form textarea { resize: vertical; min-height: 110px; }
+.form__consent { display: grid; grid-template-columns: auto 1fr; gap: .75rem; align-items: start; font-size: .78rem; line-height: 1.5; color: rgba(255, 255, 255, .85); margin: .2rem 0 .6rem; }
+.form__consent input { width: 1.1rem; height: 1.1rem; margin-top: .15rem; accent-color: var(--gold-light); }
+.form__submit { font-family: var(--font-head); font-weight: 700; font-size: .95rem; letter-spacing: .06em; padding: .95rem 1rem; border: 0; border-radius: 5px; background: var(--gold-grad); color: var(--navy); cursor: pointer; width: 100%; transition: filter .2s; }
+.form__submit:hover { filter: brightness(1.08); }
+.form__submit:focus-visible { outline: 3px solid var(--gold-light); outline-offset: 2px; }
+.form__note { margin: 0; font-size: .82rem; min-height: 1.2em; text-align: center; color: rgba(255, 255, 255, .75); }
 .form-embed { display: block; width: 100%; height: 660px; border: 0; background: transparent; }
 
 /* Footer */
@@ -221,11 +221,11 @@ p { margin: 0 0 1em; }
 @media (max-width: 700px) { .projects { grid-template-columns: 1fr; } }
 @media (max-width: 560px) {
   .services, .steps { grid-template-columns: 1fr; }
-  .header__logo img { height: 48px; }
+  .header__logo img { height: 66px; }
+  :root { --header-h: 84px; }
   .footer__inner { grid-template-columns: 1fr; }
   .footer__contact { justify-items: start; }
   .hero__actions .btn, .cta__copy .btn { width: 100%; }
-  .form__row { grid-template-columns: 1fr; }
 }
 @media (min-width: 961px) {
   .hero { min-height: min(70vh, 620px); }
@@ -259,7 +259,7 @@ p { margin: 0 0 1em; }
 <header class="header" id="top">
   <div class="container header__inner">
     <a href="#top" class="header__logo" aria-label="La Costa Construction Service LLC">
-      <img src="assets/logos/logo-horizontal.svg" alt="La Costa Construction Service LLC" width="101" height="60">
+      <img src="assets/logos/logo-horizontal.svg" alt="La Costa Construction Service LLC" width="162" height="96">
     </a>
     <nav class="header__nav" aria-label="Main">
       <a href="#services">Services</a>
@@ -516,25 +516,18 @@ p { margin: 0 0 1em; }
       <div class="form-card" id="form-card">
         <!-- Formulario de respaldo (envía por email). Si se define GHL_FORM_ID en el script, se reemplaza por el formulario de GoHighLevel. -->
         <div class="form-card__inner">
-          <h3>Free quote</h3>
-          <p class="sub">We reply as soon as possible.</p>
           <form class="form" id="quote-form" novalidate>
-            <div class="form__row">
-              <label>Full name<input type="text" name="name" autocomplete="name" required placeholder="Your name"></label>
-              <label>Phone<input type="tel" name="phone" autocomplete="tel" required placeholder="(850) 000-0000"></label>
-            </div>
-            <label>Email<input type="email" name="email" autocomplete="email" placeholder="you@email.com"></label>
-            <label>Service
-              <select name="service">
-                <option>Interior painting</option>
-                <option>Exterior painting</option>
-                <option>Trim &amp; drywall finishing</option>
-                <option>Cleaning</option>
-                <option>Painting + cleaning</option>
-              </select>
+            <input type="text" name="first" autocomplete="given-name" placeholder="Enter your first name" aria-label="First name" required>
+            <input type="text" name="last" autocomplete="family-name" placeholder="Enter your last name" aria-label="Last name">
+            <input type="tel" name="phone" autocomplete="tel" placeholder="+1 (555) 000-0000*" aria-label="Phone" required>
+            <input type="email" name="email" autocomplete="email" placeholder="your@email.com*" aria-label="Email" required>
+            <input type="text" name="address" autocomplete="street-address" placeholder="Enter your Address" aria-label="Address">
+            <textarea name="message" placeholder="Describe your project here" aria-label="Project description"></textarea>
+            <label class="form__consent">
+              <input type="checkbox" name="sms">
+              <span>Opt in to receive SMS notifications, alerts &amp; occasional marketing communications.</span>
             </label>
-            <label>Tell us about your project<textarea name="message" placeholder="Rooms, surfaces, timeline…"></textarea></label>
-            <button type="submit" class="btn btn--gold btn--block">Request a Quote</button>
+            <button type="submit" class="form__submit">Submit</button>
             <p class="form__note" id="form-note" role="status"></p>
           </form>
         </div>
@@ -595,10 +588,12 @@ p { margin: 0 0 1em; }
       e.preventDefault();
       var f = new FormData(form);
       var note = document.getElementById("form-note");
-      if (!f.get("name") || !f.get("phone")) { note.textContent = "Please add your name and phone."; return; }
-      var body = "Name: " + f.get("name") + "\nPhone: " + f.get("phone") + "\nEmail: " + (f.get("email") || "-") +
-                 "\nService: " + f.get("service") + "\n\n" + (f.get("message") || "");
-      window.location.href = "mailto:" + CONTACT_EMAIL + "?subject=" + encodeURIComponent("Quote request — " + f.get("name")) + "&body=" + encodeURIComponent(body);
+      if (!f.get("first") || !f.get("phone") || !f.get("email")) { note.textContent = "Please add your first name, phone and email."; return; }
+      var name = (f.get("first") + " " + (f.get("last") || "")).trim();
+      var body = "Name: " + name + "\nPhone: " + f.get("phone") + "\nEmail: " + f.get("email") +
+                 "\nAddress: " + (f.get("address") || "-") + "\nSMS opt-in: " + (f.get("sms") ? "Yes" : "No") +
+                 "\n\n" + (f.get("message") || "");
+      window.location.href = "mailto:" + CONTACT_EMAIL + "?subject=" + encodeURIComponent("Quote request — " + name) + "&body=" + encodeURIComponent(body);
       note.textContent = "Opening your email app…";
     });
   }
