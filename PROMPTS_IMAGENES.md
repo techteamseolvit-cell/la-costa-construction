@@ -40,7 +40,7 @@ Todos los prompts empiezan con el comando `/proshot`.
 /proshot Detail of the front entry of a modest home: a painted front door in deep blue-gray with a standard brushed-nickel handle, white door frame and trim, a doormat, a small potted plant, plain concrete step, warm afternoon light showing a smooth brushed finish. Tight framing, shallow depth of field, ordinary hardware.
 
 ### 8 · `project-06.webp` — 3:2 (también en "About")
-/proshot Over-the-shoulder shot of a painter in a plain white t-shirt and work pants carefully cutting in along a ceiling line with an angled brush in a normal home bedroom, drop cloth on the carpet, painter's tape on the trim, a stepladder and a paint can with an open lid at the side. Face turned away or out of frame. Authentic work-in-progress, not posed.
+/proshot Work-in-progress scene inside an ordinary home room with no people in the frame: a stepladder, a paint tray with a roller loaded with fresh paint, an angled brush resting on an open paint can, painter's tape along the white trim, a canvas drop cloth on the floor, one wall half painted in warm off-white with a clean straight line. Window daylight, tidy and organized job site. Low three-quarter angle focused on the tools. Optional logo: add at the end of the prompt, e.g. "the paint can has a small navy label with the La Costa Construction logo" or "the drop cloth has the logo printed in a corner".
 
 ### 9 · `project-07.webp` — 3:2
 /proshot Standard hall bathroom just repainted: light warm-white walls, white semi-gloss trim and door casing, a basic white tub/shower and a builder-grade vanity with a plain mirror, a small window with daylight. Clean and well finished, nothing luxurious. Straight-on view.
