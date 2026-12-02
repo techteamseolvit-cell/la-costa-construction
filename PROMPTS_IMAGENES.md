@@ -12,47 +12,47 @@ Formato: horizontal 16:9 / 3:2, mínimo 1600 px de ancho.
 
 ## Bloque de estilo (se pega al final de cada prompt)
 
-Todos los prompts empiezan con el comando `/proshoot`.
+Todos los prompts empiezan con el comando `/proshot`.
 
 > Photorealistic documentary photograph, taken like a real contractor's phone/DSLR job photo, natural light, true-to-life colors, realistic textures and small imperfections, ordinary middle-class American home, modest and lived-in, not staged, not luxury, not a magazine shoot. No text, no logos, no watermarks, no people looking at the camera, no illustration, no CGI look, no HDR oversaturation.
 
 ## Prompts
 
 ### 1 · `hero.webp` — 16:9
-/proshoot Exterior of an ordinary single-story ranch-style home in a Florida Gulf Coast suburb, freshly painted light gray-beige with white trim and a dark gray front door, attached one-car garage, a simple concrete driveway, a small lawn with a couple of shrubs and one palm tree, neighbors' similar houses softly visible down the street, clear sky, soft late-afternoon light. Paint looks clean and even. Eye-level, wide, space on the left side of the frame.
+/proshot Exterior of an ordinary single-story ranch-style home in a Florida Gulf Coast suburb, freshly painted light gray-beige with white trim and a dark gray front door, attached one-car garage, a simple concrete driveway, a small lawn with a couple of shrubs and one palm tree, neighbors' similar houses softly visible down the street, clear sky, soft late-afternoon light. Paint looks clean and even. Eye-level, wide, space on the left side of the frame.
 
 ### 2 · `problem.webp` — 4:3
-/proshoot Close-up of the exterior wall of a modest Florida home with sun-faded, peeling paint on wood trim and siding near a window, chalky residue, small cracks, one small patch already scraped to show the bare surface. Plain, honest documentary shot of normal wear from sun and humidity. Shallow depth of field.
+/proshot Close-up of the exterior wall of a modest Florida home with sun-faded, peeling paint on wood trim and siding near a window, chalky residue, small cracks, one small patch already scraped to show the bare surface. Plain, honest documentary shot of normal wear from sun and humidity. Shallow depth of field.
 
 ### 3 · `project-01.webp` — 3:2 (también va al CTA)
-/proshoot Front of a typical single-story three-bedroom house with a small front porch after an exterior repaint: soft gray-blue walls, white trim and fascia, a plain white garage door, a simple front door in a muted color, standard shrubs and a modest lawn, a mailbox, a pickup truck parked on the driveway. Ordinary suburban street, clear but not dramatic light. Straight-on, clean paint lines, a normal, believable home.
+/proshot Front of a typical single-story three-bedroom house with a small front porch after an exterior repaint: soft gray-blue walls, white trim and fascia, a plain white garage door, a simple front door in a muted color, standard shrubs and a modest lawn, a mailbox, a pickup truck parked on the driveway. Ordinary suburban street, clear but not dramatic light. Straight-on, clean paint lines, a normal, believable home.
 
 ### 4 · `project-02.webp` — 3:2
-/proshoot Small, ordinary living room of a middle-class home just after painting: warm off-white walls with straight cut lines against white baseboards, a standard window with plain blinds, carpet or vinyl plank floor, a regular fabric sofa, a TV stand, a few family items. Natural daylight, normal ceiling height, lived-in and tidy, nothing designer. Eye-level, standard wide lens.
+/proshot Small, ordinary living room of a middle-class home just after painting: warm off-white walls with straight cut lines against white baseboards, a standard window with plain blinds, carpet or vinyl plank floor, a regular fabric sofa, a TV stand, a few family items. Natural daylight, normal ceiling height, lived-in and tidy, nothing designer. Eye-level, standard wide lens.
 
 ### 5 · `project-03.webp` — 3:2
-/proshoot Everyday family kitchen with freshly painted light-beige walls, white trim, standard wood-tone or white builder-grade cabinets, laminate or basic granite counters, a regular stainless fridge and a window over the sink. Clean and well finished, a few normal items on the counter. Soft daylight, slightly elevated three-quarter view, no luxury details.
+/proshot Everyday family kitchen with freshly painted light-beige walls, white trim, standard wood-tone or white builder-grade cabinets, laminate or basic granite counters, a regular stainless fridge and a window over the sink. Clean and well finished, a few normal items on the counter. Soft daylight, slightly elevated three-quarter view, no luxury details.
 
 ### 6 · `project-04.webp` — 3:2
-/proshoot Regular bedroom with one slate-blue accent wall behind a standard bed, other walls in light warm gray, white trim, simple bedding, basic wooden nightstands and lamps, carpeted floor, daylight from a side window. The line between accent wall and white ceiling is sharp. Modest and comfortable, symmetrical eye-level shot.
+/proshot Regular bedroom with one slate-blue accent wall behind a standard bed, other walls in light warm gray, white trim, simple bedding, basic wooden nightstands and lamps, carpeted floor, daylight from a side window. The line between accent wall and white ceiling is sharp. Modest and comfortable, symmetrical eye-level shot.
 
 ### 7 · `project-05.webp` — 3:2
-/proshoot Detail of the front entry of a modest home: a painted front door in deep blue-gray with a standard brushed-nickel handle, white door frame and trim, a doormat, a small potted plant, plain concrete step, warm afternoon light showing a smooth brushed finish. Tight framing, shallow depth of field, ordinary hardware.
+/proshot Detail of the front entry of a modest home: a painted front door in deep blue-gray with a standard brushed-nickel handle, white door frame and trim, a doormat, a small potted plant, plain concrete step, warm afternoon light showing a smooth brushed finish. Tight framing, shallow depth of field, ordinary hardware.
 
 ### 8 · `project-06.webp` — 3:2 (también en "About")
-/proshoot Over-the-shoulder shot of a painter in a plain white t-shirt and work pants carefully cutting in along a ceiling line with an angled brush in a normal home bedroom, drop cloth on the carpet, painter's tape on the trim, a stepladder and a paint can with an open lid at the side. Face turned away or out of frame. Authentic work-in-progress, not posed.
+/proshot Over-the-shoulder shot of a painter in a plain white t-shirt and work pants carefully cutting in along a ceiling line with an angled brush in a normal home bedroom, drop cloth on the carpet, painter's tape on the trim, a stepladder and a paint can with an open lid at the side. Face turned away or out of frame. Authentic work-in-progress, not posed.
 
 ### 9 · `project-07.webp` — 3:2
-/proshoot Standard hall bathroom just repainted: light warm-white walls, white semi-gloss trim and door casing, a basic white tub/shower and a builder-grade vanity with a plain mirror, a small window with daylight. Clean and well finished, nothing luxurious. Straight-on view.
+/proshot Standard hall bathroom just repainted: light warm-white walls, white semi-gloss trim and door casing, a basic white tub/shower and a builder-grade vanity with a plain mirror, a small window with daylight. Clean and well finished, nothing luxurious. Straight-on view.
 
 ### 10 · `project-08.webp` — 3:2 (también en "About")
-/proshoot Empty living room and hallway of a regular home right after a paint and cleaning job: freshly painted walls, spotless vinyl-plank floors with light reflections, clean windows, a folded drop cloth and a bucket in one corner. Bright and ready to move in. Wide shot, natural window light.
+/proshot Empty living room and hallway of a regular home right after a paint and cleaning job: freshly painted walls, spotless vinyl-plank floors with light reflections, clean windows, a folded drop cloth and a bucket in one corner. Bright and ready to move in. Wide shot, natural window light.
 
 ### 11 · `project-09.webp` — 3:2 (también en el hero)
-/proshoot Side view of a modest one-story house with lap siding repainted in a soft sand-beige, white trim, a small covered back porch with simple wood railings, a wooden privacy fence in the background, a stepladder and drop cloth set to the side. Normal backyard with grass, warm evening light, sharp paint lines.
+/proshot Side view of a modest one-story house with lap siding repainted in a soft sand-beige, white trim, a small covered back porch with simple wood railings, a wooden privacy fence in the background, a stepladder and drop cloth set to the side. Normal backyard with grass, warm evening light, sharp paint lines.
 
 ### 12 · `materials.webp` — 16:9 (fondo de proceso y footer)
-/proshoot Top-down flat lay on a canvas drop cloth: plain paint cans, a few brushes and rollers, painter's tape, a putty knife, color swatch cards in whites, grays and one navy tone, a pencil and a tape measure. Tidy, practical tools of the trade, softly worn. Soft diffused light and muted tones so text can sit on top with a dark overlay.
+/proshot Top-down flat lay on a canvas drop cloth: plain paint cans, a few brushes and rollers, painter's tape, a putty knife, color swatch cards in whites, grays and one navy tone, a pencil and a tape measure. Tidy, practical tools of the trade, softly worn. Soft diffused light and muted tones so text can sit on top with a dark overlay.
 
 ## Notas
 
