@@ -1,0 +1,625 @@
+<!-- La Costa Construction Service LLC — pegar en un widget HTML de Elementor (plantilla Elementor Canvas / ancho completo) -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Open+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* La Costa Construction Service — landing
+   Brandbook: Dark Navy #112135 · Light Gold #FFD87B · Antique Gold #BE811C
+   Tipografía: Montserrat (títulos) · Open Sans (texto) */
+
+:root {
+  --navy: #112135;
+  --navy-2: #1a3150;
+  --navy-deep: #0b1624;
+  --gold-light: #ffd87b;
+  --gold: #be811c;
+  --gold-grad: linear-gradient(135deg, #be811c 0%, #ffd87b 50%, #be811c 100%);
+  --white: #fff;
+  --paper: #f7f4ec;
+  --ink: #112135;
+  --muted: #5d6877;
+  --line: rgba(17, 33, 53, .14);
+  --radius: 6px;
+  --font-head: "Montserrat", "Arial", sans-serif;
+  --font-body: "Open Sans", system-ui, sans-serif;
+  --header-h: 116px;
+  --pentagon: polygon(50% 0, 100% 38%, 82% 100%, 18% 100%, 0 38%);
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { background: var(--navy); scroll-behavior: smooth; scroll-padding-top: var(--header-h); }
+body { margin: 0; font-family: var(--font-body); color: var(--ink); background: var(--white); line-height: 1.65; -webkit-font-smoothing: antialiased; }
+img { max-width: 100%; display: block; }
+a { color: inherit; text-decoration: none; }
+ul, ol { margin: 0; padding: 0; list-style: none; }
+h1, h2, h3 { font-family: var(--font-head); font-weight: 700; line-height: 1.15; letter-spacing: -.01em; margin: 0 0 .5em; }
+h1 { font-size: clamp(2.2rem, 5.2vw, 3.7rem); }
+h2 { font-size: clamp(1.8rem, 3.4vw, 2.7rem); }
+h3 { font-size: 1.2rem; }
+p { margin: 0 0 1em; }
+
+.container { width: min(1180px, 100% - 40px); margin-inline: auto; }
+
+.eyebrow { font-family: var(--font-head); text-transform: uppercase; letter-spacing: .2em; font-size: .78rem; color: var(--gold); margin-bottom: 1rem; font-weight: 600; display: flex; align-items: center; gap: .7rem; }
+.eyebrow::before { content: ""; width: .7rem; height: .7rem; background: var(--gold-grad); clip-path: var(--pentagon); flex: none; }
+.hero .eyebrow, .section--dark .eyebrow, .process .eyebrow { color: var(--gold-light); }
+
+/* Botones */
+.btn { display: inline-flex; align-items: center; justify-content: center; padding: .95rem 1.8rem; border-radius: var(--radius); font-family: var(--font-head); font-weight: 700; font-size: .85rem; letter-spacing: .1em; text-transform: uppercase; border: 2px solid transparent; cursor: pointer; transition: filter .2s, background .2s, color .2s, transform .2s; }
+.btn:hover { transform: translateY(-1px); }
+.btn:focus-visible, summary:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible, a:focus-visible { outline: 3px solid var(--gold-light); outline-offset: 2px; }
+.btn--gold { background: var(--gold-grad); color: var(--navy); }
+.btn--gold:hover { filter: brightness(1.08); }
+.btn--ghost { border-color: rgba(255, 255, 255, .8); color: var(--white); }
+.btn--ghost:hover { background: var(--white); color: var(--navy); }
+.btn--dark { background: var(--navy); color: var(--gold-light); }
+.btn--dark:hover { background: var(--navy-2); }
+.btn--sm { padding: .7rem 1.3rem; font-size: .78rem; }
+.btn--block { width: 100%; }
+
+/* Header */
+.header { position: sticky; top: var(--lc-sticky-top, 0px); z-index: 50; background: var(--white); border-bottom: 3px solid transparent; border-image: var(--gold-grad) 1; box-shadow: 0 2px 14px rgba(17, 33, 53, .1); }
+.header__inner { display: flex; align-items: center; gap: 1.5rem; min-height: var(--header-h); }
+.header__logo img { height: 96px; width: auto; }
+.header__nav { display: flex; gap: 1.7rem; margin-left: auto; }
+.header__nav a { font-family: var(--font-head); font-size: .82rem; font-weight: 600; letter-spacing: .04em; }
+.header__nav a:hover { color: var(--gold); }
+.header .btn { white-space: nowrap; }
+.header__phone { font-family: var(--font-head); font-weight: 700; font-size: .95rem; letter-spacing: .02em; }
+
+/* Hero */
+.hero { position: relative; background: var(--navy); color: var(--white); padding: clamp(3rem, 7vw, 6rem) 0; overflow: hidden; isolation: isolate; min-height: min(88vh, 780px); display: flex; align-items: center; }
+.hero__bg { position: absolute; inset: 0; z-index: -1; background:
+  radial-gradient(900px 520px at 88% 8%, rgba(255, 216, 123, .2), transparent 60%),
+  linear-gradient(135deg, var(--navy-deep) 0%, var(--navy) 60%, var(--navy-2) 100%); }
+.hero__bg::before { content: ""; position: absolute; right: -6%; top: 50%; width: min(620px, 70vw); aspect-ratio: 1; transform: translateY(-50%); background: url("https://techteamseolvit-cell.github.io/la-costa-construction/assets/logos/brandmark-gold.svg") center / contain no-repeat; opacity: .07; }
+.hero__bg::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(11, 22, 36, .82) 0%, rgba(11, 22, 36, .5) 55%, rgba(11, 22, 36, .2) 100%), linear-gradient(0deg, rgba(11, 22, 36, .45) 0%, transparent 35%); }
+.hero__slide { position: absolute; inset: 0; background-size: cover; background-position: center; opacity: 0; will-change: transform, opacity; animation: heroKenBurns 35s linear infinite; animation-delay: calc(var(--i) * 7s - .5s); }
+@keyframes heroKenBurns {
+  0% { opacity: 0; transform: scale(1) translate(0, 0); }
+  3% { opacity: 1; }
+  20% { opacity: 1; }
+  24% { opacity: 0; transform: scale(1.08) translate(-1%, -.6%); }
+  100% { opacity: 0; transform: scale(1.08) translate(-1%, -.6%); }
+}
+.hero__copy { max-width: 46rem; }
+.hero h1 span { background: var(--gold-grad); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.hero__lead { font-size: 1.1rem; max-width: 34em; color: rgba(255, 255, 255, .88); }
+.hero__points { margin: 1.5rem 0 2rem; display: grid; gap: .6rem; }
+.hero__points li, .cta__points li { padding-left: 1.7rem; position: relative; }
+.hero__points li::before, .cta__points li::before { content: ""; position: absolute; left: 0; top: .5em; width: .8rem; height: .8rem; background: var(--gold-grad); clip-path: var(--pentagon); }
+.hero__actions { display: flex; flex-wrap: wrap; gap: .9rem; }
+
+/* Barra de confianza */
+.trust { background: var(--gold-grad); color: var(--navy); }
+.trust__grid { display: grid; grid-template-columns: repeat(4, 1fr); }
+.trust__item { padding: 1.4rem 1rem; text-align: center; border-left: 1px solid rgba(17, 33, 53, .22); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: .2rem; }
+.trust__item:first-child { border-left: 0; }
+.trust__item strong { font-family: var(--font-head); font-size: 1.45rem; line-height: 1.2; font-weight: 800; white-space: nowrap; }
+.trust__item span { font-size: .95rem; line-height: 1.3; font-weight: 600; }
+
+/* Secciones */
+.section { padding: clamp(3.5rem, 8vw, 6.5rem) 0; }
+.section--dark { background: var(--navy); color: var(--white); }
+.section--alt { background: var(--paper); }
+.section__head { max-width: 46rem; margin-bottom: 3rem; }
+.section__head--center { margin-inline: auto; text-align: center; }
+.section__head--center .eyebrow { justify-content: center; }
+.section--dark .section__head p:not(.eyebrow) { color: rgba(255, 255, 255, .78); }
+
+.split { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(2rem, 6vw, 5rem); align-items: center; }
+.split--reverse .media, .split--reverse .mosaic { order: -1; }
+
+/* Imágenes: si la foto no existe se muestra un fondo navy con la marca; al subir la foto (NOMBRE.webp) se reemplaza sola */
+.media { margin: 0; aspect-ratio: 4 / 3; border-radius: 10px; background: linear-gradient(135deg, var(--navy), var(--navy-2)); background-size: cover; background-position: center; position: relative; overflow: hidden; border: 1px solid var(--line); }
+.media:not(.has-image)::before { content: ""; position: absolute; inset: 0; background: url("https://techteamseolvit-cell.github.io/la-costa-construction/assets/logos/brandmark-gold.svg") center / 34% no-repeat; opacity: .16; }
+
+/* Projects */
+.projects { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+.project figcaption, .tile figcaption { position: absolute; left: 0; right: 0; bottom: 0; z-index: 2; padding: 2.4rem 1rem .9rem; color: var(--white); font-family: var(--font-head); font-weight: 600; letter-spacing: .06em; font-size: .82rem; text-transform: uppercase; background: linear-gradient(to top, rgba(11, 22, 36, .85), transparent); }
+.project:not(.has-image) figcaption, .tile:not(.has-image) figcaption { background: none; color: var(--gold-light); }
+.project.has-image { transition: transform .3s; }
+.project.has-image:hover { transform: translateY(-3px); }
+
+/* About */
+.mosaic { display: grid; grid-template-columns: 1.05fr 1fr; grid-template-rows: 1fr 1fr; gap: 12px; aspect-ratio: 4 / 3; }
+.tile { aspect-ratio: auto; height: 100%; }
+.tile--a { grid-row: 1 / 3; }
+
+/* Servicios */
+.services { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px; background: rgba(255, 216, 123, .3); border: 1px solid rgba(255, 216, 123, .3); }
+.service { background: var(--navy); padding: 2rem 1.6rem 2.2rem; transition: background .25s; }
+.service:hover { background: var(--navy-2); }
+.service__num { font-family: var(--font-head); font-weight: 700; color: var(--gold-light); font-size: .95rem; letter-spacing: .15em; display: block; margin-bottom: 2.5rem; }
+.service h3 { color: var(--white); }
+.service p { color: rgba(255, 255, 255, .74); font-size: .94rem; margin: 0; }
+
+/* Process */
+.process { position: relative; isolation: isolate; overflow: hidden; background: var(--navy-deep); color: var(--white); }
+.process__bg { position: absolute; inset: 0; z-index: -1; background-size: cover; background-position: center; }
+.process__bg.has-image::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(11, 22, 36, .94), rgba(11, 22, 36, .9)); }
+.steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.5rem; }
+.steps li { padding-top: 1.4rem; border-top: 3px solid var(--gold-light); }
+.steps__num { font-family: var(--font-head); font-weight: 800; font-size: 2.8rem; line-height: 1; background: var(--gold-grad); -webkit-background-clip: text; background-clip: text; color: transparent; display: block; margin-bottom: .6rem; }
+.steps p { color: rgba(255, 255, 255, .78); font-size: .94rem; }
+
+/* Checks */
+.checks { display: grid; gap: .9rem; margin-top: 1.5rem; }
+.checks li { padding-left: 2rem; position: relative; }
+.checks li::before { content: ""; position: absolute; left: 0; top: .4em; width: 1.05rem; height: .6rem; border-left: 3px solid var(--gold); border-bottom: 3px solid var(--gold); transform: rotate(-45deg); }
+
+/* FAQ */
+.faq { display: grid; grid-template-columns: .8fr 1.2fr; gap: clamp(2rem, 6vw, 5rem); align-items: start; }
+.faq .section__head { margin: 0; }
+.faq details { border-bottom: 1px solid var(--line); padding: 1.2rem 0; }
+.faq summary { cursor: pointer; list-style: none; font-family: var(--font-head); font-weight: 600; display: flex; justify-content: space-between; gap: 1rem; align-items: center; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "+"; font-size: 1.6rem; color: var(--gold); line-height: 1; }
+.faq details[open] summary::after { content: "−"; }
+.faq details p { margin: .8rem 0 0; color: var(--muted); }
+
+/* CTA final */
+.cta { background: var(--gold-grad); color: var(--navy); }
+.cta__band { position: relative; isolation: isolate; overflow: hidden; padding: clamp(3.5rem, 6vw, 5rem) 0; }
+.cta__photo { position: absolute; top: 0; right: 0; bottom: 0; width: 62%; z-index: -1; background-size: cover; background-position: center; -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 60%); mask-image: linear-gradient(to right, transparent 0%, #000 60%); }
+.cta__grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 520px); gap: clamp(2rem, 5vw, 4.5rem); align-items: center; }
+.cta__copy { display: grid; gap: 1.4rem; justify-items: start; max-width: 32rem; }
+.cta__copy h2, .cta__copy p { margin: 0; }
+.cta__copy p { font-size: 1.05rem; }
+.cta__points { display: grid; gap: .6rem; font-weight: 600; }
+.cta__points li::before { background: var(--navy); }
+
+/* Formulario */
+.form-card { position: relative; background: var(--navy); color: var(--white); border-radius: 10px; border-top: 5px solid var(--gold-light); box-shadow: 0 30px 60px -22px rgba(11, 22, 36, .65); overflow: hidden; }
+.form-card__inner { padding: clamp(1.25rem, 3vw, 1.75rem); }
+.form { display: grid; gap: .9rem; }
+.form input[type="text"], .form input[type="tel"], .form input[type="email"], .form textarea { font: inherit; font-size: 1rem; padding: .8rem .9rem; border: 1px solid transparent; border-radius: 5px; background: var(--white); color: var(--navy); width: 100%; }
+.form input::placeholder, .form textarea::placeholder { color: #6b7280; }
+.form textarea { resize: vertical; min-height: 110px; }
+.form__consent { display: grid; grid-template-columns: auto 1fr; gap: .75rem; align-items: start; font-size: .78rem; line-height: 1.5; color: rgba(255, 255, 255, .85); margin: .2rem 0 .6rem; }
+.form__consent input { width: 1.1rem; height: 1.1rem; margin-top: .15rem; accent-color: var(--gold-light); }
+.form__submit { font-family: var(--font-head); font-weight: 700; font-size: .95rem; letter-spacing: .06em; padding: .95rem 1rem; border: 0; border-radius: 5px; background: var(--gold-grad); color: var(--navy); cursor: pointer; width: 100%; transition: filter .2s; }
+.form__submit:hover { filter: brightness(1.08); }
+.form__submit:focus-visible { outline: 3px solid var(--gold-light); outline-offset: 2px; }
+.form__note { margin: 0; font-size: .82rem; min-height: 1.2em; text-align: center; color: rgba(255, 255, 255, .75); }
+.form-embed { display: block; width: 100%; height: 660px; border: 0; background: transparent; }
+
+/* Footer */
+.footer { position: relative; isolation: isolate; overflow: hidden; background: var(--navy-deep); color: rgba(255, 255, 255, .82); padding: 3rem 0 2rem; }
+.footer__bg { position: absolute; inset: 0; z-index: -1; background-size: cover; background-position: center; }
+.footer__bg.has-image::after { content: ""; position: absolute; inset: 0; background: rgba(11, 22, 36, .88); }
+.footer__inner { display: grid; grid-template-columns: auto 1fr; gap: 2rem; align-items: center; }
+.footer img { height: 64px; width: auto; }
+.footer__contact { display: grid; gap: .3rem; justify-items: end; font-size: .95rem; }
+.footer__contact a:hover { color: var(--gold-light); }
+.footer__bottom { grid-column: 1 / -1; margin-top: 1.5rem; padding-top: 1.5rem; border-top: 1px solid rgba(255, 255, 255, .15); display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: .6rem 1.5rem; font-size: .82rem; }
+.footer__legal { margin: 0; opacity: .7; }
+.footer__credit { margin: 0; opacity: .9; text-align: right; }
+.footer__credit a { color: var(--gold-light); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+.footer__credit a:hover { filter: brightness(1.15); }
+
+/* Responsive */
+@media (max-width: 960px) {
+  .hero__bg::after { background: linear-gradient(90deg, rgba(11, 22, 36, .9) 0%, rgba(11, 22, 36, .75) 55%, rgba(11, 22, 36, .45) 100%); }
+  .header__nav, .header__phone { display: none; }
+  .header .btn { margin-left: auto; }
+  .split, .faq { grid-template-columns: 1fr; }
+  .split--reverse .media, .split--reverse .mosaic { order: 0; }
+  .services, .steps { grid-template-columns: repeat(2, 1fr); }
+  .trust__grid { grid-template-columns: repeat(2, 1fr); }
+  .trust__item:nth-child(3) { border-left: 0; }
+  .trust__item:nth-child(n+3) { border-top: 1px solid rgba(17, 33, 53, .22); }
+  .trust__item { padding: 1.2rem .6rem; }
+  .cta__band { padding: 17rem 0 4rem; }
+  .cta__grid { grid-template-columns: 1fr; gap: 2.2rem; }
+  .cta__photo { top: 0; bottom: auto; left: 0; width: 100%; height: 17rem; -webkit-mask-image: linear-gradient(to bottom, #000 35%, transparent 100%); mask-image: linear-gradient(to bottom, #000 35%, transparent 100%); }
+}
+@media (max-width: 700px) { .projects { grid-template-columns: 1fr; } }
+@media (max-width: 560px) {
+  .trust__item strong { font-size: 1.1rem; }
+  .trust__item span { font-size: .85rem; }
+  .services, .steps { grid-template-columns: 1fr; }
+  .header__logo img { height: 66px; }
+  .header .btn--sm { font-size: .68rem; letter-spacing: .06em; padding: .65rem .9rem; }
+  :root { --header-h: 84px; }
+  .footer__inner { grid-template-columns: 1fr; }
+  .footer__contact { justify-items: start; }
+  .footer__bottom { flex-direction: column; align-items: flex-start; }
+  .footer__credit { text-align: left; }
+  .hero__actions .btn, .cta__copy .btn { width: 100%; }
+}
+@media (min-width: 961px) {
+  .hero { min-height: min(70vh, 620px); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .hero__slide { animation: none; }
+  .hero__slide:first-child { opacity: 1; }
+  html { scroll-behavior: auto; }
+  .btn, .project.has-image { transition: none; }
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HousePainter",
+  "name": "La Costa Construction Service LLC",
+  "description": "Interior and exterior painting, trim and drywall finishing, and cleaning services on the Emerald Coast, Florida.",
+  "telephone": "+1-850-362-8079",
+  "email": "lccs8421@gmail.com",
+  "areaServed": [
+    {"@type": "City", "name": "Fort Walton Beach, Florida"},
+    {"@type": "AdministrativeArea", "name": "Emerald Coast, Florida"}
+  ],
+  "knowsAbout": ["Interior painting", "Exterior painting", "Trim and drywall finishing", "Cleaning services"]
+}
+</script>
+<!-- HEADER -->
+<header class="header" id="top">
+  <div class="container header__inner">
+    <a href="#top" class="header__logo" aria-label="La Costa Construction Service LLC">
+      <img src="https://techteamseolvit-cell.github.io/la-costa-construction/assets/logos/logo-horizontal.svg" alt="La Costa Construction Service LLC" width="162" height="96">
+    </a>
+    <nav class="header__nav" aria-label="Main">
+      <a href="#services">Services</a>
+      <a href="#projects">Projects</a>
+      <a href="#process">Process</a>
+      <a href="#about">About</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <a href="tel:+18503628079" class="header__phone">(850) 362-8079</a>
+    <a href="#quote" class="btn btn--gold btn--sm">Request a Quote</a>
+  </div>
+</header>
+
+<main>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero__bg" aria-hidden="true">
+    <div class="hero__slide" data-image="hero" style="--i:0"></div>
+    <div class="hero__slide" data-image="project-01" style="--i:1"></div>
+    <div class="hero__slide" data-image="project-04" style="--i:2"></div>
+    <div class="hero__slide" data-image="project-09" style="--i:3"></div>
+    <div class="hero__slide" data-image="project-02" style="--i:4"></div>
+  </div>
+  <div class="container hero__inner">
+    <div class="hero__copy">
+      <p class="eyebrow">Emerald Coast · Fort Walton Beach, FL</p>
+      <h1>Painting contractor in <span>Fort Walton Beach</span> &amp; the Emerald Coast</h1>
+      <p class="hero__lead">Interior and exterior painting and cleaning that make your home look better and feel more comfortable. Precise work, quality materials, finished as agreed.</p>
+      <ul class="hero__points">
+        <li>20 years of experience</li>
+        <li>Quality finishes, delivered on time</li>
+        <li>Warranty on our work</li>
+      </ul>
+      <div class="hero__actions">
+        <a href="#quote" class="btn btn--gold">Request a Quote</a>
+        <a href="tel:+18503628079" class="btn btn--ghost">Call now</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BARRA DE CONFIANZA -->
+<section class="trust">
+  <div class="container trust__grid">
+    <div class="trust__item">
+      <strong>20 Years</strong>
+      <span>of experience</span>
+    </div>
+    <div class="trust__item">
+      <strong>Paint + Clean</strong>
+      <span>one team, one quote</span>
+    </div>
+    <div class="trust__item">
+      <strong>Emerald Coast</strong>
+      <span>Fort Walton Beach, FL</span>
+    </div>
+    <div class="trust__item">
+      <strong>Warranty</strong>
+      <span>on our work</span>
+    </div>
+  </div>
+</section>
+
+<!-- PROBLEMA -->
+<section class="section problem">
+  <div class="container split">
+    <div class="split__copy">
+      <p class="eyebrow">The Problem</p>
+      <h2>A tired paint job makes the whole house look tired.</h2>
+      <p>Salt air, sun and humidity wear down paint fast on the coast. Peeling, fading and rushed finishes lower the look of your home and its value on your street.</p>
+      <p>You need a crew that preps properly, uses the right materials and leaves the job clean — so the result looks great and lasts.</p>
+    </div>
+    <figure class="media" data-image="problem" aria-label="Exterior wall with worn paint"></figure>
+  </div>
+</section>
+
+<!-- SERVICIOS -->
+<section class="section section--dark" id="services">
+  <div class="container">
+    <div class="section__head">
+      <p class="eyebrow">Services</p>
+      <h2>Painting and cleaning, done with precision.</h2>
+      <p>We transform spaces with craftsmanship and attention to detail — and adapt to the materials each client chooses.</p>
+    </div>
+    <div class="services">
+      <article class="service">
+        <span class="service__num">01</span>
+        <h3>Interior Painting</h3>
+        <p>Clean lines, even coverage and fresh colors that make every room feel brighter and more comfortable.</p>
+      </article>
+      <article class="service">
+        <span class="service__num">02</span>
+        <h3>Exterior Painting</h3>
+        <p>Durable finishes for siding, trim and entries, built to stand up to coastal sun, salt and humidity.</p>
+      </article>
+      <article class="service">
+        <span class="service__num">03</span>
+        <h3>Trim &amp; Drywall Finishing</h3>
+        <p>Repairs, patching and smooth, level surfaces ready for paint, with sharp trim details.</p>
+      </article>
+      <article class="service">
+        <span class="service__num">04</span>
+        <h3>Cleaning</h3>
+        <p>Detailed cleaning after painting or construction, so the space is ready to enjoy the same day.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section class="section section--alt" id="projects">
+  <div class="container">
+    <div class="section__head">
+      <p class="eyebrow">Our Work</p>
+      <h2>Homes that stand out in their neighborhood.</h2>
+      <p>Interior, exterior and finishing work — results designed to look great and hold up over time.</p>
+    </div>
+    <div class="projects">
+      <figure class="media project" data-image="project-01" aria-label="Exterior repaint">
+        <figcaption>Exterior repaint</figcaption>
+      </figure>
+      <figure class="media project" data-image="project-02" aria-label="Living room">
+        <figcaption>Living room</figcaption>
+      </figure>
+      <figure class="media project" data-image="project-03" aria-label="Kitchen">
+        <figcaption>Kitchen</figcaption>
+      </figure>
+      <figure class="media project" data-image="project-04" aria-label="Bedroom accent wall">
+        <figcaption>Bedroom accent wall</figcaption>
+      </figure>
+      <figure class="media project" data-image="project-05" aria-label="Front entry">
+        <figcaption>Front entry</figcaption>
+      </figure>
+      <figure class="media project" data-image="project-06" aria-label="Painting tools on site">
+        <figcaption>On-site setup</figcaption>
+      </figure>
+      <figure class="media project" data-image="project-07" aria-label="Bathroom">
+        <figcaption>Bathroom</figcaption>
+      </figure>
+      <figure class="media project" data-image="project-08" aria-label="Post-construction cleaning">
+        <figcaption>Post-construction cleaning</figcaption>
+      </figure>
+      <figure class="media project" data-image="project-09" aria-label="Siding repaint">
+        <figcaption>Siding repaint</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESO -->
+<section class="section process" id="process">
+  <div class="process__bg" data-image="materials" aria-hidden="true"></div>
+  <div class="container">
+    <div class="section__head section__head--center">
+      <p class="eyebrow">Our Process</p>
+      <h2>Four steps. No surprises.</h2>
+    </div>
+    <ol class="steps">
+      <li>
+        <span class="steps__num">01</span>
+        <h3>Project Review</h3>
+        <p>We walk through the space, the surfaces and the materials you prefer.</p>
+      </li>
+      <li>
+        <span class="steps__num">02</span>
+        <h3>Clear Quote</h3>
+        <p>Scope, price, timeline and warranty terms defined up front.</p>
+      </li>
+      <li>
+        <span class="steps__num">03</span>
+        <h3>Professional Work</h3>
+        <p>Careful prep, precise application and a clean job site every day.</p>
+      </li>
+      <li>
+        <span class="steps__num">04</span>
+        <h3>Finished Space</h3>
+        <p>A fresh, comfortable space cleaned and ready to enjoy.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- NOSOTROS -->
+<section class="section section--alt" id="about">
+  <div class="container split split--reverse">
+    <div class="mosaic">
+      <figure class="media tile tile--a" data-image="project-06" aria-label="Painting tools on site"><figcaption>Painting</figcaption></figure>
+      <figure class="media tile" data-image="project-05" aria-label="Front door trim detail"><figcaption>Trim</figcaption></figure>
+      <figure class="media tile" data-image="project-08" aria-label="Clean finished space"><figcaption>Cleaning</figcaption></figure>
+    </div>
+    <div class="split__copy">
+      <p class="eyebrow">About La Costa Construction</p>
+      <h2>Quality work. Word kept.</h2>
+      <p>With 20 years of experience, La Costa Construction Service LLC paints and cleans homes across Fort Walton Beach and the Emerald Coast. Every finish, from a painted wall to a perfect trim line, is proof of skill.</p>
+      <ul class="checks">
+        <li><strong>Quality of work.</strong> Careful prep and precise finishes on every surface.</li>
+        <li><strong>Efficiency.</strong> We organize the job and respect the schedule we agree on.</li>
+        <li><strong>Flexibility.</strong> We adapt to the materials and needs each client chooses.</li>
+        <li><strong>Warranty.</strong> We stand behind our work.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="section" id="faq">
+  <div class="container faq">
+    <div class="section__head">
+      <p class="eyebrow">Frequently Asked Questions</p>
+      <h2>Answers before you ask.</h2>
+    </div>
+    <div class="faq__list">
+      <details open>
+        <summary>How much will my project cost?</summary>
+        <p>It depends on the size of the area, the surfaces and the materials. Send us your request and we will provide a clear quote.</p>
+      </details>
+      <details>
+        <summary>What areas do you serve?</summary>
+        <p>We work in Fort Walton Beach and across the Emerald Coast.</p>
+      </details>
+      <details>
+        <summary>Do you paint both interiors and exteriors?</summary>
+        <p>Yes. We paint interior rooms, trim and drywall repairs, as well as exterior siding, trim and entries.</p>
+      </details>
+      <details>
+        <summary>Do you offer a warranty?</summary>
+        <p>Yes, we stand behind our work. Warranty terms are defined in your quote.</p>
+      </details>
+      <details>
+        <summary>Can I choose my own paint and materials?</summary>
+        <p>Of course. We work with the best materials and adapt to the ones you choose.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- CTA FINAL -->
+<section class="cta" id="quote">
+  <div class="cta__band">
+    <div class="cta__photo" data-image="project-01" aria-hidden="true"></div>
+    <div class="container cta__grid">
+      <div class="cta__copy">
+        <h2>Request your quote.</h2>
+        <p>Tell us about your project and we will contact you to discuss scope, pricing and timeline.</p>
+        <ul class="cta__points">
+          <li>20 years of experience</li>
+          <li>Quality finishes, delivered on time</li>
+          <li>Warranty on our work</li>
+        </ul>
+        <a href="tel:+18503628079" class="btn btn--dark">Call (850) 362-8079</a>
+      </div>
+
+      <div class="form-card" id="form-card">
+        <!-- Formulario de respaldo (envía por email). Si se define GHL_FORM_ID en el script, se reemplaza por el formulario de GoHighLevel. -->
+        <div class="form-card__inner">
+          <form class="form" id="quote-form" novalidate>
+            <input type="text" name="first" autocomplete="given-name" placeholder="Enter your first name" aria-label="First name" required>
+            <input type="text" name="last" autocomplete="family-name" placeholder="Enter your last name" aria-label="Last name">
+            <input type="tel" name="phone" autocomplete="tel" placeholder="+1 (555) 000-0000*" aria-label="Phone" required>
+            <input type="email" name="email" autocomplete="email" placeholder="your@email.com*" aria-label="Email" required>
+            <input type="text" name="address" autocomplete="street-address" placeholder="Enter your Address" aria-label="Address">
+            <textarea name="message" placeholder="Describe your project here" aria-label="Project description"></textarea>
+            <label class="form__consent">
+              <input type="checkbox" name="sms">
+              <span>Opt in to receive SMS notifications, alerts &amp; occasional marketing communications.</span>
+            </label>
+            <button type="submit" class="form__submit">Submit</button>
+            <p class="form__note" id="form-note" role="status"></p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer__bg" data-image="footer" aria-hidden="true"></div>
+  <div class="container footer__inner">
+    <img src="https://techteamseolvit-cell.github.io/la-costa-construction/assets/logos/logo-horizontal-dark.svg" alt="La Costa Construction Service LLC" width="108" height="64">
+    <div class="footer__contact">
+      <a href="tel:+18503628079">(850) 362-8079</a>
+      <a href="mailto:lccs8421@gmail.com">lccs8421@gmail.com</a>
+      <span>Fort Walton Beach · Emerald Coast, FL</span>
+    </div>
+    <div class="footer__bottom">
+      <p class="footer__legal">© 2026 La Costa Construction Service LLC. All rights reserved.</p>
+      <p class="footer__credit"><a href="https://seolvit.com" target="_blank" rel="noopener">Made with love by SEOLVIT</a></p>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function () {
+  // ---- Configuración ----
+  // Carpeta de fotos (debe terminar en /). Por defecto se cargan desde GitHub Pages.
+  // Para usar Medios de WordPress: subir las fotos y poner aqui la carpeta, ej. https://TUDOMINIO.com/wp-content/uploads/2026/12/
+  var IMG_BASE = "https://techteamseolvit-cell.github.io/la-costa-construction/assets/img/";
+  // ID del formulario de GoHighLevel (ej: "zZxlqV6Q0rFpGeNHBLYl"). Vacío = formulario de respaldo por email.
+  var GHL_FORM_ID = "";
+  var CONTACT_EMAIL = "lccs8421@gmail.com";
+
+  document.querySelectorAll("[data-image]").forEach(function (el) {
+    var src = IMG_BASE + el.dataset.image + ".webp";
+    var img = new Image();
+    img.onload = function () {
+      el.style.backgroundImage = 'url("' + src + '")';
+      el.classList.add("has-image");
+    };
+    img.src = src;
+  });
+
+  // Formulario GoHighLevel (opcional)
+  if (GHL_FORM_ID) {
+    var card = document.getElementById("form-card");
+    card.innerHTML = '<iframe class="form-embed" id="inline-' + GHL_FORM_ID + '" src="https://api.leadconnectorhq.com/widget/form/' + GHL_FORM_ID + '" title="Contact form" data-layout="{\'id\':\'INLINE\'}" data-trigger-type="alwaysShow" data-activation-type="alwaysActivated" data-deactivation-type="neverDeactivate" data-form-name="Contact form" data-layout-iframe-id="inline-' + GHL_FORM_ID + '" data-form-id="' + GHL_FORM_ID + '"></iframe>';
+    var s = document.createElement("script");
+    s.src = "https://link.msgsndr.com/js/form_embed.js";
+    document.body.appendChild(s);
+  }
+
+  // Formulario de respaldo: abre el correo con el mensaje listo
+  var form = document.getElementById("quote-form");
+  if (form) {
+    form.addEventListener("submit", function (e) {
+      e.preventDefault();
+      var f = new FormData(form);
+      var note = document.getElementById("form-note");
+      if (!f.get("first") || !f.get("phone") || !f.get("email")) { note.textContent = "Please add your first name, phone and email."; return; }
+      var name = (f.get("first") + " " + (f.get("last") || "")).trim();
+      var body = "Name: " + name + "\nPhone: " + f.get("phone") + "\nEmail: " + f.get("email") +
+                 "\nAddress: " + (f.get("address") || "-") + "\nSMS opt-in: " + (f.get("sms") ? "Yes" : "No") +
+                 "\n\n" + (f.get("message") || "");
+      window.location.href = "mailto:" + CONTACT_EMAIL + "?subject=" + encodeURIComponent("Quote request — " + name) + "&body=" + encodeURIComponent(body);
+      note.textContent = "Opening your email app…";
+    });
+  }
+
+  // Elementor/WordPress: oculta bloques sueltos que los embeds de terceros agregan debajo del footer
+  var IGNORED = ["SCRIPT", "STYLE", "LINK", "NOSCRIPT", "TEMPLATE"];
+  var hideStray = function () {
+    var footer = document.querySelector(".footer");
+    if (!footer) return;
+    for (var el = footer.nextElementSibling; el; el = el.nextElementSibling) {
+      if (IGNORED.indexOf(el.tagName) > -1) continue;
+      var pos = getComputedStyle(el).position;
+      if (pos === "static" || pos === "relative") el.style.setProperty("display", "none", "important");
+    }
+  };
+  hideStray();
+  new MutationObserver(hideStray).observe(document.body, { childList: true });
+
+  // Header sticky: queda debajo de la barra de admin de WordPress cuando está visible
+  var syncStickyTop = function () {
+    var bar = document.getElementById("wpadminbar");
+    var visible = bar && getComputedStyle(bar).display !== "none" && getComputedStyle(bar).position === "fixed";
+    document.documentElement.style.setProperty("--lc-sticky-top", visible ? bar.offsetHeight + "px" : "0px");
+  };
+  syncStickyTop();
+  window.addEventListener("resize", syncStickyTop);
+})();
+</script>
