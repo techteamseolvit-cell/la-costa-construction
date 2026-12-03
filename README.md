@@ -15,3 +15,7 @@
 - `elementor/la-costa-imagenes.zip`: las 13 fotos `.webp` para subir a Medios de WordPress.
 - Para usar las fotos desde Medios: subirlas y cambiar `IMG_BASE` (en el script del HTML) a la carpeta de uploads, ej. `https://TUDOMINIO.com/wp-content/uploads/2026/12/`.
 - Regenerar después de cambiar `index.html`: `python3 tools/build_elementor.py`.
+
+## Página de gracias
+- `thank-you.html`: página de gracias (fondo `project-01`, capa navy, logo, H2, texto y botón a la home).
+- `elementor/elementor-thank-you.html`: versión para pegar en Elementor (el botón apunta a `/`; cámbialo si tu home es otra URL).

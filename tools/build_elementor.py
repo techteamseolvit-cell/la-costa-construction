@@ -71,3 +71,17 @@ with zipfile.ZipFile(zpath, "w", zipfile.ZIP_STORED) as z:
         z.write(f, f.name)
 print(dest, dest.stat().st_size // 1024, "KB")
 print(zpath, zpath.stat().st_size // 1024, "KB")
+
+
+# ---- Página de gracias ----
+ty = (ROOT / "thank-you.html").read_text(encoding="utf-8")
+ty_fonts = re.search(r'<link rel="preconnect" href="https://fonts.googleapis.com">.*?rel="stylesheet">', ty, re.S).group(0)
+ty_style = re.search(r"<style>.*?</style>", ty, re.S).group(0)
+ty_body = re.search(r"<body>(.*)</body>", ty, re.S).group(1).strip()
+ty_out = "<!-- La Costa Construction — pagina de gracias. Pegar en un widget HTML de Elementor (plantilla Canvas / ancho completo). -->\n"
+ty_out += "\n".join([ty_fonts, ty_style, ty_body]) + "\n"
+ty_out = ty_out.replace('"assets/', '"' + BASE)
+ty_out = ty_out.replace('href="index.html"', 'href="/"')  # boton: lleva a la home del sitio
+assert 'assets/' not in ty_out.replace(BASE, "").replace("assets/img/<nombre>", "")
+(ROOT / "elementor" / "elementor-thank-you.html").write_text(ty_out, encoding="utf-8")
+print("thank-you embed OK")
