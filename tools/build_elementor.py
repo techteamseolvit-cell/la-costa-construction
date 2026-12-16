@@ -13,6 +13,7 @@ src = (ROOT / "index.html").read_text(encoding="utf-8")
 
 fonts = re.search(r'<link rel="preconnect" href="https://fonts.googleapis.com">.*?rel="stylesheet">', src, re.S).group(0)
 style = re.search(r"<style>.*?</style>", src, re.S).group(0)
+chat = re.search(r'<script src="https://widgets.leadconnectorhq.com/loader.js"[^>]*></script>', src).group(0)
 ldjson = re.search(r'<script type="application/ld\+json">.*?</script>', src, re.S).group(0)
 body = re.search(r"<body>(.*)</body>", src, re.S).group(1).strip()
 
@@ -48,7 +49,7 @@ assert body.endswith("})();\n</script>")
 body = body[: -len("})();\n</script>")] + extra_js + "})();\n</script>"
 
 out = "<!-- La Costa Construction Service LLC — pegar en un widget HTML de Elementor (plantilla Elementor Canvas / ancho completo) -->\n"
-out += "\n".join([fonts, style, ldjson, body]) + "\n"
+out += "\n".join([fonts, chat, style, ldjson, body]) + "\n"
 
 # Rutas relativas -> absolutas (GitHub Pages). Para usar Medios de WordPress, cambiar IMG_BASE.
 out = out.replace('"assets/', '"' + BASE)
